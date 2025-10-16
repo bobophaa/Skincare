@@ -1,0 +1,210 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ស្បែកបន្សំ (Combination Skin)</title>  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+     <header class="fixed-top">
+      <nav class="navbar navbar-expand-lg navbar-light bg-white 
+      " >
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center" href="#">
+            <img
+              src="../img/image copy 3.png"
+              alt="Logo"
+              class="myimg"
+              style="height: 40px"
+            />
+            <span class="ms-2 fw-bold" style="color: #e91e63">phalura</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+       
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto ">
+              <li class="nav-item">
+                <a class="nav-link" href="/index.html">ទំព័រដើម</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="/assets/webpage/product.html">ផលិតផល</a></li>
+              <li class="nav-item">
+                <a class="nav-link" href="../webpage/takecare.html">គន្លឹះថែស្បែក</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#">អំពីយើង</a></li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">ទំនាក់ទំនង</a>
+              </li>
+            </ul>
+            <form class="d-flex pe-4 myse" role="search">
+      <input class="form-control me-2 rounded-5 text-secondary" type="search" placeholder="ស្វែងរក................... " aria-label="Search"/>
+      <!-- <div class="pink"><i class="bi bi-heart-fill" style="color: #e91e63;"></i></div> -->
+      <!-- <button class="btn btn-outline-success" type="submit">Search</button> -->
+    </form>
+    <div class="pink hoco">
+      <i class="fa-solid fa-heart p-2 myicon "></i>
+      <i class="fa-solid fa-cart-shopping p-2 myicon "></i>
+    </div>
+    <!-- <i class="bi bi-heart-fill pink myicon p-2"></i><i class="fa-solid fa-cart-shopping pink myicon p-2"></i> -->
+            <a href="assets/webpage/product.html" class="btn btn-primary ms-3">ចូលទិញទំនិញ</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+  <section class="container py-5">
+  <h2 class="text-center text-success mb-5 my-5"> ការទិញរបស់ខ្ញុំ (My Cart)</h2>
+
+  <div class="row">
+    <!-- Product Item -->
+    <div class="col-md-8">
+      <div class="card mb-4 shadow-sm border-0 rounded-4">
+        <div class="card-body d-flex align-items-center">
+          <img
+            src="https://i.pinimg.com/736x/b7/f4/5f/b7f45fd8332b515c929a6ff9b6b924dc.jpg"
+            class="rounded-4 me-4"
+            alt="Product"
+            width="100"
+          />
+          <div class="flex-grow-1">
+            <h5 class="mb-1">Cleanser សម្រាប់ស្បែកធម្មតា</h5>
+            <p class="text-muted mb-1">100ml</p>
+            <div class="d-flex align-items-center justify-content-between">
+              <span class="fw-bold text-success">$15.00</span>
+              <div>
+                <button class="btn btn-light border">-</button>
+                <span class="mx-2">1</span>
+                <button class="btn btn-light border">+</button>
+              </div>
+            </div>
+          </div>
+          <button class="btn btn-outline-danger ms-3">
+            <i class="fa fa-trash"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Another product -->
+      <div class="card mb-4 shadow-sm border-0 rounded-4">
+        <div class="card-body d-flex align-items-center">
+          <img
+            src="https://i.pinimg.com/736x/1b/7f/ea/1b7fea9290d9abf1a63cbe42b4cf4584.jpg"
+            class="rounded-4 me-4"
+            alt="Product"
+            width="100"
+          />
+          <div class="flex-grow-1">
+            <h5 class="mb-1">Moisturizer សម្រាប់ស្បែកប្រេង</h5>
+            <p class="text-muted mb-1">50ml</p>
+            <div class="d-flex align-items-center justify-content-between">
+              <span class="fw-bold text-success">$20.00</span>
+              <div>
+                <button class="btn btn-light border">-</button>
+                <span class="mx-2">2</span>
+                <button class="btn btn-light border">+</button>
+              </div>
+            </div>
+          </div>
+          <button class="btn btn-outline-danger ms-3">
+            <i class="fa fa-trash"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Summary -->
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 rounded-4 p-4 sticky-top">
+        <h4 class="mb-3 text-success">សង្ខេបការទិញ</h4>
+        <div class="d-flex justify-content-between mb-2">
+          <span>Subtotal</span>
+          <span>$55.00</span>
+        </div>
+        <div class="d-flex justify-content-between mb-2">
+          <span>Shipping</span>
+          <span>$5.00</span>
+        </div>
+        <hr />
+        <div class="d-flex justify-content-between fw-bold mb-3">
+          <span>Total</span>
+          <span>$60.00</span>
+        </div>
+        <button class="btn btn-success w-100 rounded-4 py-2">
+          បន្តការទិញ (Checkout)
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-white pt-5 pb-4" style="background: linear-gradient(to right, #ec407a, #f48fb1);">
+  <div class="container text-center text-md-left">
+    <div class="row text-center text-md-left">
+
+      <!-- Brand -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h4 class="text-uppercase mb-4 fw-bold">Phalura</h4>
+        <p>ផលិតផលថែរក្សាស្បែកធម្មជាតិ ដែលផ្តល់អារម្មណ៍ទន់ភ្លឺ ស្រស់ស្រាយ និងមានទំនុកចិត្ត។</p>
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase mb-4 fw-bold">មើលបន្ថែម</h6>
+        <p><a href="#" class="text-white text-decoration-none">អំពីយើង</a></p>
+        <p><a href="#" class="text-white text-decoration-none">ផលិតផល</a></p>
+        <p><a href="#" class="text-white text-decoration-none">ពាក្យសរសើរ</a></p>
+        <p><a href="#" class="text-white text-decoration-none">ទំនាក់ទំនង</a></p>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h6 class="text-uppercase mb-4 fw-bold">ទំនាក់ទំនង</h6>
+        <p>📍 ភ្នំពេញ, កម្ពុជា</p>
+        <p>✉️ info@phalura.com</p>
+        <p>📞 +855 12 345 678</p>
+      </div>
+
+      <!-- Social -->
+      <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mt-3">
+        <h6 class="text-uppercase mb-4 fw-bold">តាមដានយើង</h6>
+        <a href="#" class="btn btn-outline-light btn-sm m-1 rounded-circle">🌐</a>
+        <a href="#" class="btn btn-outline-light btn-sm m-1 rounded-circle">📘</a>
+        <a href="#" class="btn btn-outline-light btn-sm m-1 rounded-circle">📷</a>
+        <a href="#" class="btn btn-outline-light btn-sm m-1 rounded-circle">🎥</a>
+      </div>
+
+    </div>
+
+    <hr class="my-3">
+
+    <!-- Copyright -->
+    <div class="row d-flex justify-content-center">
+      <div class="col-md-7 col-lg-8">
+        <p class="text-center">© 2025 <strong>Phalura</strong> | រក្សាសិទ្ធិគ្រប់យ៉ាង</p>
+      </div>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>
