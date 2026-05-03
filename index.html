@@ -6,7 +6,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+<link rel="icon" href="http://127.0.0.1:5503/assets/img/image%20copy%203.png">
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
@@ -22,59 +22,55 @@
   </head>
 
   <body>
-    <header class="fixed-top">
-      <nav class="navbar navbar-expand-lg navbar-light bg-light
-      " >
-        <div class="container">
-          <a class="navbar-brand d-flex align-items-center" href="#">
-            <img
-              src="assets/img/image copy 3.png"
-              alt="Logo"
-              class="myimg"
-              style="height: 40px"
-            />
-            <span class="ms-2 fw-bold" style="color: #e91e63">phalura</span>
-          </a>
+<header class="fixed-top">
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="assets/img/image copy 3.png" alt="Logo" class="myimg" style="height: 40px" />
+        <span class=" fw-bold" style="color: #e91e63">phalura</span>
+      </a>
 
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarNav"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-       
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto ">
-              <li class="nav-item">
-                <a class="nav-link" href="#">ទំព័រដើម</a>
-              </li>
-              <li class="nav-item"><a class="nav-link" href="assets/webpage/product.html">ផលិតផល</a></li>
-              <li class="nav-item">
-                <a class="nav-link" href="assets/webpage/takecare.html">គន្លឹះថែស្បែក</a>
-              </li>
-              <li class="nav-item"><a class="nav-link" href="#">អំពីយើង</a></li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">ទំនាក់ទំនង</a>
-              </li>
-            </ul>
-            <form class="d-flex pe-4 myse" role="search">
-      <input class="form-control me-2 rounded-5 text-secondary" type="search" placeholder="ស្វែងរក................... " aria-label="Search"/>
-      <!-- <div class="pink"><i class="bi bi-heart-fill" style="color: #e91e63;"></i></div> -->
-      <!-- <button class="btn btn-outline-success" type="submit">Search</button> -->
-    </form>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item ">
+            <a class="nav-link pink" href="#"><i class="bi bi-house-door-fill me-1"></i>ទំព័រដើម</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="assets/webpage/product.html"><i class="bi bi-box-seam me-1"></i>ផលិតផល</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="assets/webpage/takecare.html"><i class="bi bi-droplet-half me-1"></i>គន្លឹះថែស្បែក</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="assets/webpage/abtus.html"><i class="bi bi-person-circle me-1"></i>អំពីយើង</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/assets/webpage/contactus.html"><i class="bi bi-telephone-fill me-1"></i>ទំនាក់ទំនង</a>
+          </li>
+        </ul>
+<form class="d-flex pe-4 myse position-relative" role="search">
+  <i class="fa-solid fa-magnifying-glass position-absolute" 
+     style="left: 15px; top: 50%; transform: translateY(-50%); color: #999;"></i>
+  <input class="form-control rounded-5 ps-5 text-secondary" 
+         type="search" 
+         placeholder="ស្វែងរក..................." 
+         aria-label="Search"/>
+</form>
+
     <div class="pink hoco">
       <i class="fa-solid fa-heart p-2 myicon "></i>
-      <i class="fa-solid fa-cart-shopping p-2 myicon "></i>
+   <a href="assets/webpage/cart.html">   <i class="fa-solid fa-cart-shopping p-2 myicon "></i></a>
     </div>
-    <!-- <i class="bi bi-heart-fill pink myicon p-2"></i><i class="fa-solid fa-cart-shopping pink myicon p-2"></i> -->
-            <a href="assets/webpage/product.html" class="btn btn-primary ms-3">ចូលទិញទំនិញ</a>
-          </div>
-        </div>
-      </nav>
-    </header>
+        <a href="assets/webpage/buy.html" class="btn btn-primary ms-3">ចូលទិញទំនិញ</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
       <main>
     <div class="">
     <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000" data-bs-ride="carousel">
@@ -100,7 +96,7 @@
               ស្រស់ថ្លា រលោង និងមានសុខភាពល្អ។
             </p>
             <div class="mt-4 hero-buttons">
-              <a href="#about" class="btn btn-primary btn-lg me-3">ស្វែងយល់បន្ថែម</a>
+              <a href="assets/webpage/more.html" class="btn btn-primary btn-lg me-3">ស្វែងយល់បន្ថែម</a>
               <a href="#products" class="btn btn-outline-primary btn-lg">ទិញឥឡូវនេះ</a>
             </div>
           </div></div>

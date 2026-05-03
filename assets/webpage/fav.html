@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ចំណូលចិត្តរបស់អ្នក</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans Khmer', sans-serif;
+            background-color: #fff8f2;
+        }
+        .heart-page {
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .heart-page h2 {
+            color: #ff4d6d;
+            margin-bottom: 30px;
+        }
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+            height: 200px;
+            object-fit: cover;
+        }
+        .card-body h5 {
+            font-weight: bold;
+        }
+        .btn-fav {
+            background-color: #ff4d6d;
+            color: white;
+            border-radius: 50px;
+        }
+        .btn-fav:hover {
+            background-color: #ff1a3c;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Heart Page Content -->
+    <div class="heart-page container">
+        <h2><i class="bi bi-heart-fill"></i> ផលិតផលដែលអ្នកចូលចិត្ត</h2>
+        <p>នេះជាតារាងផលិតផលដែលអ្នកបានចូលចិត្ត។ អ្នកអាចមើល និងទិញផលិតផលទាំងនេះបាន។</p>
+
+        <div class="row mt-4 g-4">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x200.png?text=Product+1" alt="Product 1">
+                    <div class="card-body">
+                        <h5>សាប៊ូបោកស្បែក</h5>
+                        <p>ផលិតផលសម្រាប់ស្បែកសម្អាត និងទទួលបានភាពភ្លឺស្រស់។</p>
+                        <button class="btn btn-fav"><i class="bi bi-cart-fill"></i> ទិញឥឡូវ</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x200.png?text=Product+2" alt="Product 2">
+                    <div class="card-body">
+                        <h5>ឡូស្យុងស្បែក</h5>
+                        <p>ឡូស្យុងសម្រាប់ថែរក្សាស្បែក និងការពារការរលាក។</p>
+                        <button class="btn btn-fav"><i class="bi bi-cart-fill"></i> ទិញឥឡូវ</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x200.png?text=Product+3" alt="Product 3">
+                    <div class="card-body">
+                        <h5>ម៉ាសផ្ទុកស្បែក</h5>
+                        <p>ម៉ាសផ្ទុកស្បែកដែលផ្ដល់សំណើម និងធ្វើឲ្យស្បែកស្រស់ស្អាត។</p>
+                        <button class="btn btn-fav"><i class="bi bi-cart-fill"></i> ទិញឥឡូវ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

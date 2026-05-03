@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="km">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ស្វែងយល់បន្ថែម — Love Your Skin</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <style>
+      :root {
+        --accent-pink: #e91e63;
+        --accent-soft: #fff0f6;
+        --muted: #6c757d;
+        --card-radius: 1.25rem;
+      }
+      .more {
+        margin-top: 100px;
+      }
+
+      .rounded-card {
+        border-radius: var(--card-radius);
+        box-shadow: 0 8px 24px rgba(20, 20, 20, 0.06);
+        background: #fff;
+      }
+
+      .text-accent {
+        color: var(--accent-pink);
+      }
+      .btn-accent {
+        background: var(--accent-pink);
+        color: #fff;
+        border: none;
+        transition: transform 0.18s ease, box-shadow 0.18s ease;
+      }
+      .btn-accent:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 30px rgba(233, 30, 99, 0.14);
+      }
+
+      .skin-card img {
+        width: 150px;
+        object-fit: cover;
+        height: 340px;
+        border-top-left-radius: var(--card-radius);
+        border-top-right-radius: var(--card-radius);
+      }
+      .hero {
+               background-color:rgba(255, 255, 255, 0.672);
+
+        border-radius: 1rem;
+      }
+
+      .pill {
+        display: inline-block;
+        padding: 0.35rem 0.8rem;
+        border-radius: 999px;
+        background: rgba(233, 30, 99, 0.08);
+        color: var(--accent-pink);
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+
+      .small-muted {
+        color: var(--muted);
+      }
+      footer {
+        color: #6b6b6b;
+      }
+
+      /* Responsive tweaks */
+      @media (max-width: 768px) {
+        .skin-card img {
+          height: 120px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="fixed-top">
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+          <a
+            class="navbar-brand d-flex align-items-center"
+            href="../webpage/cart.html"
+          >
+            <img
+              src="../img/image copy 3.png"
+              alt="Logo"
+              class="myimg"
+              style="height: 40px"
+            />
+            <span class="pink fw-bold" style="color: ../webpage/cart.htmle91e63"
+              >phalura</span
+            >
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="../webpage/cart.htmlnavbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="/index.html"
+                  ><i class="bi bi-house-door-fill me-1"></i>ទំព័រដើម</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../webpage/product.html"
+                  ><i class="bi bi-box-seam me-1"></i>ផលិតផល</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../webpage/takecare.html"
+                  ><i class="bi bi-droplet-half me-1"></i>គន្លឹះថែស្បែក</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../webpage/cart.html"
+                  ><i class="bi bi-person-circle me-1"></i>អំពីយើង</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../webpage/cart.html"
+                  ><i class="bi bi-telephone-fill me-1"></i>ទំនាក់ទំនង</a
+                >
+              </li>
+            </ul>
+            <form class="d-flex pe-4 myse position-relative" role="search">
+              <i
+                class="fa-solid fa-magnifying-glass position-absolute"
+                style="
+                  left: 15px;
+                  top: 50%;
+                  transform: translateY(-50%);
+                  color: ../webpage/cart.html999;
+                "
+              ></i>
+              <input
+                class="form-control rounded-5 ps-5 text-secondary"
+                type="search"
+                placeholder="ស្វែងរក..................."
+                aria-label="Search"
+              />
+            </form>
+
+            <div class="pink hoco">
+              <i class="fa-solid fa-heart p-2 myicon"></i>
+              <i class="fa-solid fa-cart-shopping p-2 myicon"></i>
+            </div>
+            <a href="../webpage/product.html" class="btn btn-primary ms-3"
+              >ចូលទិញទំនិញ</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <main class="container pb-5 more">
+      <div class="hero p-4 p-md-5 rounded-card mb-5">
+        <div class="row align-items-center">
+          <div class="col-md-7">
+            <span class="pill mb-3">ស្វែងយល់បន្ថែម</span>
+            <h1 class="display-6 fw-bold mt-2 pink">
+              សេចក្តីដឹងគោលពីការថែរក្សាស្បែក
+            </h1>
+            <p class="lead small-muted text-econdary">
+              អត្ថបទនេះជាណែនាំសង្ខេបសម្រាប់ការថែរក្សាស្បែកទាំងរស់័រភាគ —
+              ពីរបៀបថ្ងៃនិងយប់ ទៅផលិតផលដែលសាកសម។
+              ជួយអ្នករករបៀបសាកសមសម្រាប់ស្បែករបស់អ្នក។
+            </p>
+            <div class="mt-3">
+              <a href="#types" class="btn btn-accent rounded-pill me-2"
+                >មើលប្រភេទស្បែក</a
+              >
+              <a href="#routines" class="btn btn-outline-secondary rounded-pill"
+                >របៀបថែរក្សា</a
+              >
+            </div>
+          </div>
+
+          <div class="col-md-5 text-center">
+            <img
+              src="https://i.pinimg.com/736x/d1/8d/e7/d18de78482e2ca0662075c4a40ae2260.jpg"
+              alt="Love Your Skin"
+              class="img-fluid rounded-card shadow-soft"
+              style="max-height: 260px; object-fit: cover"
+            />
+          </div>
+        </div>
+      </div>
+
+      <section id="types" class="mb-5">
+        <h3 class="mb-5 text-accent" >ប្រភេទស្បែក (Quick guide)</h3>
+        <div class="row g-4">
+          <!-- Normal -->
+          <div class="col-md-4">
+            <div class="rounded-card skin-card p-0 overflow-hidden">
+              <img
+                src="https://i.pinimg.com/736x/f2/db/e9/f2dbe9578a811adc6e05b9aa59cc0ef9.jpg"
+                alt="Normal skin"
+                class="w-100"
+              />
+              <div class="p-3">
+                <h5 class="mb-1">ស្បែកធម្មតា</h5>
+                <p class="small-muted mb-2">សមតុល្យ ល្អ រវាងប្រេង និងសំណើម</p>
+                <div class="d-flex gap-2">
+                  <a
+                    href="normalskin.html"
+                    class="btn btn-outline-primary btn-sm rounded-pill"
+                    >ស្វែងយល់បន្ថែម</a
+                  >
+                  <a href="shop.html" class="btn btn-sm btn-accent rounded-pill"
+                    >ទិញផលិតផល</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Oily -->
+          <div class="col-md-4">
+            <div class="rounded-card skin-card p-0 overflow-hidden">
+              <img
+                src="https://www.reequil.com/cdn/shop/articles/Best_Cures_For_Pimples_And_Oily_Skin_featured_image_reequil.jpg?v=1652787200"
+                alt="Oily skin"
+                class="w-100"
+              />
+              <div class="p-3">
+                <h5 class="mb-1">ស្បែកប្រេង</h5>
+                <p class="small-muted mb-2">ប្រេងច្រើន T-zone និងរន្ធញើសធំ</p>
+                <div class="d-flex gap-2">
+                  <a
+                    href="Oilyskin.html"
+                    class="btn btn-outline-primary btn-sm rounded-pill"
+                    >ស្វែងយល់បន្ថែម</a
+                  >
+                  <a href="shop.html" class="btn btn-sm btn-accent rounded-pill"
+                    >ទិញផលិតផល</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dry -->
+          <div class="col-md-4">
+            <div class="rounded-card skin-card p-0 overflow-hidden">
+              <img
+                src="https://www.fresh.com/dw/image/v2/BDJQ_PRD/on/demandware.static/-/Library-Sites-Fresh-SharedLibrary/default/dw7db04d97/BLOG2023/SEOBlog_April_23_TreatDryDehydratedSkin_1572x1871.jpg?sw=970&sh=1423&sm=cut"
+                alt="Dry skin"
+                class="w-100"
+              />
+              <div class="p-3">
+                <h5 class="mb-1">ស្បែកស្ងួត</h5>
+                <p class="small-muted mb-2">ខ្វះសំណើម ងាយស្ងួត</p>
+                <div class="d-flex gap-2">
+                  <a
+                    href="dryskin.html"
+                    class="btn btn-outline-primary btn-sm rounded-pill"
+                    >ស្វែងយល់បន្ថែម</a
+                  >
+                  <a href="shop.html" class="btn btn-sm btn-accent rounded-pill"
+                    >ទិញផលិតផល</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Combination -->
+          <div class="col-md-6">
+            <div class="rounded-card skin-card p-0 overflow-hidden">
+              <img
+                src="https://i.pinimg.com/1200x/a8/79/0d/a8790d1b5cbc1fa9dded4373fa20feaf.jpg"
+                alt="Combination"
+                class="w-100"
+              />
+              <div class="p-3">
+                <h5 class="mb-1">ស្បែកបន្សំ</h5>
+                <p class="small-muted mb-2">ប្រេងនិងស្ងួតនៅតំបន់ផ្សេងៗ</p>
+                <div class="d-flex gap-2">
+                  <a
+                    href="CombinationSkin.html"
+                    class="btn btn-outline-primary btn-sm rounded-pill"
+                    >ស្វែងយល់បន្ថែម</a
+                  >
+                  <a href="shop.html" class="btn btn-sm btn-accent rounded-pill"
+                    >ទិញផលិតផល</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sensitive -->
+          <div class="col-md-6">
+            <div class="rounded-card skin-card p-0 overflow-hidden">
+              <img
+                src="https://images.herzindagi.info/image/2022/May/sensitive-skin-products.jpg"
+                alt="Sensitive"
+                class="w-100"
+              />
+              <div class="p-3">
+                <h5 class="mb-1">ស្បែកងាយរងគ្រោះ</h5>
+                <p class="small-muted mb-2">ត្រូវការប្រភេទទន់ និងគ្មានក្លិន</p>
+                <div class="d-flex gap-2">
+                  <a
+                    href="danger.html"
+                    class="btn btn-outline-primary btn-sm rounded-pill"
+                    >ស្វែងយល់បន្ថែម</a
+                  >
+                  <a href="shop.html" class="btn btn-sm btn-accent rounded-pill"
+                    >ទិញផលិតផល</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ROUTINES -->
+      <section id="routines" class="mb-5">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="rounded-card p-4">
+              <h4 class="mb-3 text-accent">របៀបព្រឹក (Morning Routine)</h4>
+              <ol class="small-muted">
+                <li>
+                  1) លាងមុខដោយ cleanser ថ្នមៗ (ពេញមួយថ្ងៃ) — ប្រើ ១ ដងព្រឹក
+                </li>
+                <li>2) ​Toner ឬ hydrating mist (បេីចាំ)</li>
+                <li>3) សេរ៉ូម hyaluronic acid បើចាំបាច់</li>
+                <li>4) Moisturizer លំហាត់សម្រាប់ប្រភេទស្បែក</li>
+                <li>5) Sunscreen SPF 30+ ជាជម្រើសចុងក្រោយ</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="rounded-card p-4">
+              <h4 class="mb-3 text-accent">របៀបយប់ (Night Routine)</h4>
+              <ol class="small-muted">
+                <li>1) យកម៉ាស៊ីនលាងឬ oil-based remover បើមានម៉េកអាប់</li>
+                <li>2) Cleanser ទ្វេដង (double cleanse) ប្រសិនបើចាំបាច់</li>
+                <li>3) Toner / Essence បន្ថែមសំណើម</li>
+                <li>4) Serum (antioxidant / retinol សម្រាប់អ្នកដែលទទួលបាន)</li>
+                <li>5) Rich moisturizer ឬ sleeping mask ជាការសម្រេចចិត្ត</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCT RECOMMENDATIONS -->
+      <section id="products" class="mb-5">
+        <h4 class="mb-3 text-accent">ផលិតផលណែនាំ</h4>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="rounded-card p-3 text-center">
+              <img
+                src="https://i.pinimg.com/1200x/39/db/bb/39dbbb3ef47e48c06dcf4cfb57c41869.jpg"
+                alt="Cleanser"
+                class="img-fluid mb-3"
+                style="height: 140px; object-fit: cover"
+              />
+              <h6 class="mb-1">Gentle Cleanser</h6>
+              <p class="small-muted mb-2">សាកសម​សម្រាប់ស្បែកធម្មតា និងសំរឹត</p>
+              <div class="d-flex gap-2 justify-content-center">
+                <a
+                  href="product-detail.html?id=cleanser01"
+                  class="btn btn-outline-secondary btn-sm rounded-pill"
+                  >ពត៌មាន</a
+                >
+                <a href="shop.html" class="btn btn-accent btn-sm rounded-pill"
+                  >បញ្ចូលទំព័រ</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="rounded-card p-3 text-center">
+              <img
+                src="https://i.pinimg.com/1200x/5e/ac/ba/5eacbaac64a0682c7ce45cd41c606106.jpg"
+                alt="Moisturizer"
+                class="img-fluid mb-3"
+                style="height: 140px; object-fit: cover"
+              />
+              <h6 class="mb-1">Oil-free Moisturizer</h6>
+              <p class="small-muted mb-2">ល្អសម្រាប់ស្បែកប្រេង និងសំរឹត</p>
+              <div class="d-flex gap-2 justify-content-center">
+                <a
+                  href="product-detail.html?id=moist01"
+                  class="btn btn-outline-secondary btn-sm rounded-pill"
+                  >ពត៌មាន</a
+                >
+                <a href="shop.html" class="btn btn-accent btn-sm rounded-pill"
+                  >បញ្ចូលទំព័រ</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="rounded-card p-3 text-center">
+              <img
+                src="https://i.pinimg.com/1200x/93/0b/0f/930b0f660d480e5d67f660176db5f2cf.jpg"
+                alt="Mask"
+                class="img-fluid mb-3"
+                style="height: 140px; object-fit: cover"
+              />
+              <h6 class="mb-1">Hydrating Mask</h6>
+              <p class="small-muted mb-2">សម្រាប់ស្បែកស្ងួត និងបន្សំ</p>
+              <div class="d-flex gap-2 justify-content-center">
+                <a
+                  href="product-detail.html?id=mask01"
+                  class="btn btn-outline-secondary btn-sm rounded-pill"
+                  >ពត៌មាន</a
+                >
+                <a href="shop.html" class="btn btn-accent btn-sm rounded-pill"
+                  >បញ្ចូលទំព័រ</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="mb-5">
+        <h4 class="mb-3 text-accent">សំណួរញឹកញាប់ (FAQ)</h4>
+        <div class="accordion rounded-card p-3" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqOne">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOne"
+              >
+                តើខ្ញុំត្រូវដឹងអ្វីខ្លះដើម្បីសម្គាល់ប្រភេទស្បែក?
+              </button>
+            </h2>
+            <div
+              id="collapseOne"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body small-muted">
+                ពិនិត្យមើលការមើលស្បែកបន្ទាប់ពីលាងមុខ៖
+                ប្រសិនបើស្បែកភ្លឺមែនពេលប៉ះអាចជាស្បែកប្រេង; ប្រសិនបើមានការស្ងួត
+                ឬរញ្ជួយអាចជាស្បែកស្ងួត; ប្រសិនបើមានរុំងតំបន់ផ្សេងគ្នា
+                នោះគឺស្បែកបន្សំ។
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo"
+              >
+                តើសេរ៉ូមគួរប្រើយ៉ាងដូចម្តេច?
+              </button>
+            </h2>
+            <div
+              id="collapseTwo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body small-muted">
+                ជ្រើសសេរ៉ូមទៅតាមចំណង់ចាំបាច់ (hydration, brightening,
+                anti-aging). កុំប្រើសេរ៉ូមដ៏ខ្លាំងពេលអ្នករងគ្រោះឬមានប្រតិកម្ម។
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqThree">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseThree"
+              >
+                តើ sunscreen ទាមទារ​ជាប្រចាំមែនទេ?
+              </button>
+            </h2>
+            <div
+              id="collapseThree"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body small-muted">
+                មែនទេ — sunscreen គឺសំខាន់សម្រាប់ការពារស្បែកពីកាំរស្មី UV
+                និងជួយទប់ស្កាត់ការចាស់ដាច់នៃស្បែក។ ប្រើរាល់ព្រឹកគ្រប់ពេលចេញក្រៅ។
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="text-center mb-5">
+        <a href="shop.html" class="btn btn-accent btn-lg rounded-pill px-5"
+          >ចូល​ទៅហាង — ចាប់ផ្តើមថែរក្សា</a
+        >
+        <p class="mt-3 small-muted">
+          ឬ
+          <a href="love-your-skin.html" class="text-accent"
+            >ស្វែងយល់ពីការស្រលាញ់ស្បែក</a
+          >
+        </p>
+      </section>
+    </main>
+
+    <footer
+      class="text-white pt-5 pb-4"
+      style="background: linear-gradient(to right, #ec407a, #f48fb1)"
+    >
+      <div class="container text-center text-md-left">
+        <div class="row text-center text-md-left">
+          <!-- Brand -->
+          <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+            <h4 class="text-uppercase mb-4 fw-bold">Phalura</h4>
+            <p>
+              ផលិតផលថែរក្សាស្បែកធម្មជាតិ ដែលផ្តល់អារម្មណ៍ទន់ភ្លឺ ស្រស់ស្រាយ
+              និងមានទំនុកចិត្ត។
+            </p>
+          </div>
+
+          <!-- Links -->
+          <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+            <h6 class="text-uppercase mb-4 fw-bold">មើលបន្ថែម</h6>
+            <p>
+              <a href="#" class="text-white text-decoration-none">អំពីយើង</a>
+            </p>
+            <p>
+              <a href="#" class="text-white text-decoration-none">ផលិតផល</a>
+            </p>
+            <p>
+              <a href="#" class="text-white text-decoration-none">ពាក្យសរសើរ</a>
+            </p>
+            <p>
+              <a href="#" class="text-white text-decoration-none">ទំនាក់ទំនង</a>
+            </p>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+            <h6 class="text-uppercase mb-4 fw-bold">ទំនាក់ទំនង</h6>
+            <p>📍 ភ្នំពេញ, កម្ពុជា</p>
+            <p>✉️ info@phalura.com</p>
+            <p>📞 +855 12 345 678</p>
+          </div>
+
+          <!-- Social -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mt-3">
+            <h6 class="text-uppercase mb-4 fw-bold">តាមដានយើង</h6>
+            <a href="#" class="btn btn-outline-light btn-sm m-1 rounded-circle"
+              >🌐</a
+            >
+            <a href="#" class="btn btn-outline-light btn-sm m-1 rounded-circle"
+              >📘</a
+            >
+            <a href="#" class="btn btn-outline-light btn-sm m-1 rounded-circle"
+              >📷</a
+            >
+            <a href="#" class="btn btn-outline-light btn-sm m-1 rounded-circle"
+              >🎥</a
+            >
+          </div>
+        </div>
+
+        <hr class="my-3" />
+
+        <!-- Copyright -->
+        <div class="row d-flex justify-content-center">
+          <div class="col-md-7 col-lg-8">
+            <p class="text-center">
+              © 2025 <strong>Phalura</strong> | រក្សាសិទ្ធិគ្រប់យ៉ាង
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ការទូទាត់</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Kantumruy Pro', sans-serif;
+    }
+    .payment-section {
+      background: #fff7fa;
+      padding: 100px;
+    }
+
+    .payment-section h2 {
+      color: #e75480;
+      font-weight: 700;
+    }
+
+    .card {
+      border-radius: 20px;
+      background: #ffffff;
+    }
+
+    .nav-tabs .nav-link {
+      color: #e75480;
+      border: none
+    }
+
+    .nav-tabs .nav-link.active {
+      color: #d9436f;
+      border-bottom: 3px solid #e75480;
+    }
+
+    .btn-pay {
+      background-color: #e75480;
+      color: white;
+      font-weight: 600;
+      border-radius: 10px;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .btn-pay:hover {
+      background-color: #d9436f;
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body>
+  <section class="payment-section pb-5">
+    <div class="container">
+      <h2 class="text-center mb-4 pink fw-bolder my-3">ជ្រើសរើសវិធីទូទាត់របស់អ្នក / Choose Your Payment Method</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="card p-4 shadow-lg border-0 rounded-4">
+
+            <!-- Payment Tabs -->
+            <ul class="nav nav-tabs mb-4 justify-content-center" id="paymentTab" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active fw-semibold" id="card-tab" data-bs-toggle="tab" data-bs-target="#card" type="button" role="tab">💳 ទូទាត់ដោយកាត / Card Payment</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link fw-semibold" id="qr-tab" data-bs-toggle="tab" data-bs-target="#qr" type="button" role="tab">🔲 ទូទាត់តាម QR Code</button>
+              </li>
+            </ul>
+
+            <!-- Tab Content -->
+            <div class="tab-content" id="paymentTabContent">
+
+              <!-- 💳 Card Payment -->
+              <div class="tab-pane fade show active" id="card" role="tabpanel">
+                <form>
+                  <div class="mb-3">
+                    <label class="form-label">ឈ្មោះម្ចាស់កាត / Cardholder Name</label>
+                    <input type="text" class="form-control" placeholder="បញ្ចូលឈ្មោះនៅលើកាត" required>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">លេខកាត / Card Number</label>
+                    <input type="text" class="form-control" placeholder="1234 5678 9012 3456" required>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">កាលបរិច្ឆេទផុតកំណត់ / Expiry</label>
+                      <input type="text" class="form-control" placeholder="MM/YY" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label class="form-label">លេខសម្ងាត់ / CVV</label>
+                      <input type="password" class="form-control" placeholder="***" required>
+                    </div>
+                  </div>
+
+                  <a href="../webpage/ss.html" class="btn btn-pay w-100 py-2">បញ្ជាក់ការទូទាត់ / Confirm Payment</a>
+                </form>
+              </div>
+
+              <!-- 🔲 QR Payment -->
+              <div class="tab-pane fade" id="qr" role="tabpanel">
+                <div class="text-center">
+                  <p class="fw-semibold mb-3">ស្កេនដើម្បីទូទាត់តាម ABA, Acleda, ឬ Wing / Scan to Pay via ABA, Acleda, or Wing</p>
+                  <img src="https://i.pinimg.com/736x/fc/e5/28/fce528c7c1730e0d85e087fac2982521.jpg" alt="QR Code" class="img-fluid rounded-3 shadow-sm" width="200">
+                  <p class="mt-3 text-muted">តម្លៃសរុបរបស់អ្នក / Your total: <span class="fw-bold text-primary">$116.23</span></p>
+                  <a href="../webpage/ss.html" class="btn btn-pay w-50 mt-3">បញ្ជាក់ការទូទាត់ / Confirm Payment</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
